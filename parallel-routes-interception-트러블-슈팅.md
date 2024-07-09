@@ -27,6 +27,8 @@
 
 Next.JS 의 **서버사이드 렌더링**의 이점을 살릴 수 있고 Modal 창을 클릭했을 때 url 조작도 할 수 있으며, 독립적인 페이지도 생성할 수 있기에 3번을 선택하기로 진행하고 문제해결에 나섰다.
 
+---
+
 ## 🦾해결 방법
 
 ![병렬라우팅 소개](https://img1.daumcdn.net/thumb/R640x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FLh4p6%2FbtsIrbFiI3c%2Flny2TCTnQFSczkBsuPL7IK%2Fimg.png)
