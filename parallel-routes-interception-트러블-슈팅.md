@@ -13,7 +13,7 @@
 
 ---
 
-## 해결 접근 방법
+## 📝해결 접근 방법
 
 페이지 접근 시에 page.tsx 는 server-side 에서 실행하고 client component 를 호출하는 식으로 진행되었다.
 
@@ -27,7 +27,7 @@
 
 Next.JS 의 **서버사이드 렌더링**의 이점을 살릴 수 있고 Modal 창을 클릭했을 때 url 조작도 할 수 있으며, 독립적인 페이지도 생성할 수 있기에 3번을 선택하기로 진행하고 문제해결에 나섰다.
 
-## 해결 방법
+## 🦾해결 방법
 
 ![병렬라우팅 소개](https://img1.daumcdn.net/thumb/R640x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FLh4p6%2FbtsIrbFiI3c%2Flny2TCTnQFSczkBsuPL7IK%2Fimg.png)
 
@@ -37,10 +37,17 @@ loading.tsx, error.tsx, 호출컴포넌트.tsx 를 정의하면 그에 맞게 �
 
 이를 통해서 동일한 레이아웃에서 여러개의 페이지를 렌더링을 동시에 할 수 있도록 하는 기능이다.
 
-### 마이페이지
+### 🧑‍💼마이페이지
 
 
 /auth/profile 페이지에서는 여러개의 독립적인 데이터를 호출해야하는 컴포넌트들이 있었으며 여러개의 슬롯을 정의하여 컴포넌트 분리를 하였다.
+
+* 개인정보 수정
+* 포인트
+* 구매목록
+* 판매목록
+* 구매한 이력서 모달창
+* 판매한 이력서 모달창
 
 모달창도 추가적으로 분리하여 해당 모달창에서 새로고침, 직접적으로 접근 시 해당 페이지를 들어 갈 수 있는 `parallel routes interception` 을 이용하였다.
 
@@ -90,7 +97,7 @@ export default function Layout({
 }
 ```
 
-### 관리자
+### 👮‍♂️관리자
 
 /admin 페이지에서는 모든 컴포넌트들이 페이지네이션을 사용중이었기에 parallel routes interception 을 이용하여 모달창만을 분리시켰다. 
 
